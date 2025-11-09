@@ -1,0 +1,7 @@
+pyOpenSSL==25.3.0
+pytest==8.4.2
+maturin==1.9.6
+cffi
+setuptools==80.9.0
+locust
+mypy

@@ -1,0 +1,264 @@
+Server Performance Analysis (2025-11-05 00:20:51)
+============================================================
+
+Test 1 (First 10)
+----------------------------------------
+Total Clients: 10
+Fastest: 0.10 ms
+Slowest: 0.28 ms
+Average: 0.19 ms
+Throughput: 5397.24 clients/sec
+
+Test 2 (First 50)
+----------------------------------------
+Total Clients: 50
+Fastest: 0.08 ms
+Slowest: 0.28 ms
+Average: 0.15 ms
+Throughput: 6563.75 clients/sec
+
+Test 3 (First 100)
+----------------------------------------
+Total Clients: 100
+Fastest: 0.08 ms
+Slowest: 0.31 ms
+Average: 0.15 ms
+Throughput: 6645.45 clients/sec
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 1000
+Fastest: 0.07 ms
+Slowest: 0.70 ms
+Average: 0.17 ms
+Throughput: 5885.39 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 00:21:28)
+============================================================
+
+Test 1 (First 10)
+----------------------------------------
+Total Clients: 10
+Fastest: 0.10 ms
+Slowest: 0.23 ms
+Average: 0.16 ms
+Throughput: 6217.36 clients/sec
+
+Test 2 (First 50)
+----------------------------------------
+Total Clients: 50
+Fastest: 0.10 ms
+Slowest: 0.48 ms
+Average: 0.18 ms
+Throughput: 5434.43 clients/sec
+
+Test 3 (First 100)
+----------------------------------------
+Total Clients: 100
+Fastest: 0.08 ms
+Slowest: 0.48 ms
+Average: 0.19 ms
+Throughput: 5278.19 clients/sec
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 1000
+Fastest: 0.06 ms
+Slowest: 1.48 ms
+Average: 0.17 ms
+Throughput: 5997.31 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 00:22:02)
+============================================================
+
+Test 1 (First 10)
+----------------------------------------
+Total Clients: 10
+Fastest: 0.08 ms
+Slowest: 0.21 ms
+Average: 0.14 ms
+Throughput: 7218.13 clients/sec
+
+Test 2 (First 50)
+----------------------------------------
+Total Clients: 50
+Fastest: 0.08 ms
+Slowest: 0.24 ms
+Average: 0.15 ms
+Throughput: 6622.78 clients/sec
+
+Test 3 (First 100)
+----------------------------------------
+Total Clients: 100
+Fastest: 0.08 ms
+Slowest: 0.30 ms
+Average: 0.15 ms
+Throughput: 6501.49 clients/sec
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 1000
+Fastest: 0.04 ms
+Slowest: 1.22 ms
+Average: 0.16 ms
+Throughput: 6262.88 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 16:57:51)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 16:58:27)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 17:10:06)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 17:11:18)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 17:14:19)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 17:18:36)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 17:21:06)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 17:24:34)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 17:27:00)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 21:01:15)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 22:13:02)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 22:17:10)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
+Server Performance Analysis (2025-11-05 22:17:38)
+============================================================
+
+Test 4 (Configured Limit)
+----------------------------------------
+Total Clients: 2
+Fastest: 10.00 ms
+Slowest: 20.00 ms
+Average: 15.00 ms
+Throughput: 66.67 clients/sec
+============================================================
+
